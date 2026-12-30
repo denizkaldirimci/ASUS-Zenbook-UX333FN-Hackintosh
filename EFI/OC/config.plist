@@ -538,9 +538,9 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>BundlePath</key>
-				<string>UTBDefault.kext</string>
+				<string>UTBMap-UX333.kext</string>
 				<key>Comment</key>
-				<string></string>
+				<string>UX333FN USB haritasi (9 port)</string>
 				<key>Enabled</key>
 				<true/>
 				<key>ExecutablePath</key>
