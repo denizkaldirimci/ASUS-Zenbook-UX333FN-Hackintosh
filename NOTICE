@@ -1,0 +1,15 @@
+ASUS ZenBook UX333FN Hackintosh
+Copyright 2026 Deniz Kaldırımcı
+https://github.com/denizkaldirimci/ASUS-ZenBook-UX333FN-Hackintosh
+
+Bu çalışma, Deniz Kaldırımcı'nın "ASUS ZenBook UX333FN Hackintosh" projesini içerir.
+This work includes the "ASUS ZenBook UX333FN Hackintosh" project by Deniz Kaldırımcı.
+
+Apache License 2.0, madde 4: Bu projeyi veya değiştirilmiş hâlini paylaşan herkes
+telif satırlarını ve bu NOTICE dosyasındaki atıfı korumak zorundadır.
+
+Bu lisansın dışında kalan dosyalar:
+- EFI/OC/config.plist: OpenCorePkg örnek ayar dosyasından türetildi, BSD 3-Clause
+  (lisanslar/OpenCorePkg.txt).
+- acpi/SSDT-GPRW.dsl ve EFI/OC/ACPI/SSDT-GPRW.aml: RehabMan'in yönteminden ve
+  Dortania'nın SSDT-GPRW yamasından uyarlandı, GPL 2.0 (lisanslar/GPL-2.0.txt).

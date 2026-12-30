@@ -1,0 +1,17 @@
+.DS_Store
+._*
+# Kisisel bilgiler: asla yuklenmemeli
+config-kisisel.plist
+kimlik-adaylari.json
+KONTROL-ET.txt
+SysReport/
+MSDM*
+# Baskalarina ait dosyalar: resmi sayfalarindan indirilir (KAYNAKLAR.md)
+*.efi
+*.icns
+*.dmg
+EFI/OC/Kexts/*
+!EFI/OC/Kexts/UTBMap-UX333.kext
+!EFI/OC/Kexts/UVCProbeLengthFix.kext
+# Derleme ciktilari
+wifi-lqm/wifi-lqm
