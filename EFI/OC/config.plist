@@ -959,7 +959,7 @@
 			<key>SysReport</key>
 			<false/>
 			<key>Target</key>
-			<integer>65</integer>
+			<integer>0</integer>
 		</dict>
 		<key>Entries</key>
 		<array/>
@@ -1036,6 +1036,10 @@
 				<key>DefaultBackgroundColor</key>
 				<data>
 				AAAAAA==
+				</data>
+				<key>UXScale</key>
+				<data>
+				Ag==
 				</data>
 			</dict>
 			<key>4D1FDA02-38C7-4A6A-9CC6-4BCCA8B30102</key>
@@ -1215,7 +1219,7 @@
 			<key>PointerSpeedDiv</key>
 			<integer>1</integer>
 			<key>PointerSpeedMul</key>
-			<integer>1</integer>
+			<integer>2</integer>
 		</dict>
 		<key>Audio</key>
 		<dict>
@@ -1292,7 +1296,7 @@
 				<key>Arguments</key>
 				<string></string>
 				<key>Comment</key>
-				<string>Grafik menu</string>
+				<string>Grafik menu, olcegi UXScale degiskeninden okur</string>
 				<key>Enabled</key>
 				<true/>
 				<key>HideVerbose</key>
@@ -1300,7 +1304,7 @@
 				<key>LoadEarly</key>
 				<false/>
 				<key>Path</key>
-				<string>OpenCanopy.efi</string>
+				<string>OpenCanopy-UX333.efi</string>
 			</dict>
 		</array>
 		<key>Input</key>
@@ -1357,7 +1361,7 @@
 			<key>TextRenderer</key>
 			<string>BuiltinGraphics</string>
 			<key>UIScale</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>UgaPassThrough</key>
 			<false/>
 		</dict>
