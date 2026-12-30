@@ -48,11 +48,11 @@
 			</dict>
 			<dict>
 				<key>Comment</key>
-				<string>GECICI: klavye isigi + NVIDIA elle kapatma denemesi</string>
+				<string>Klavye isigi + NVIDIA kapatma (yalnizca macOS)</string>
 				<key>Enabled</key>
 				<true/>
 				<key>Path</key>
-				<string>SSDT-KBLT.aml</string>
+				<string>SSDT-UX333.aml</string>
 			</dict>
 		</array>
 		<key>Delete</key>
@@ -213,6 +213,46 @@
 				<key>TableSignature</key>
 				<data>
 				RFNEVA==
+				</data>
+			</dict>
+			<dict>
+				<key>Base</key>
+				<string></string>
+				<key>BaseSkip</key>
+				<integer>0</integer>
+				<key>Comment</key>
+				<string>HGON to XGON (SSDT-UX333 ile)</string>
+				<key>Count</key>
+				<integer>1</integer>
+				<key>Enabled</key>
+				<true/>
+				<key>Find</key>
+				<data>
+				SEdPTgg=
+				</data>
+				<key>Limit</key>
+				<integer>0</integer>
+				<key>Mask</key>
+				<data>
+				</data>
+				<key>OemTableId</key>
+				<data>
+				U2dScFNzZHQ=
+				</data>
+				<key>Replace</key>
+				<data>
+				WEdPTgg=
+				</data>
+				<key>ReplaceMask</key>
+				<data>
+				</data>
+				<key>Skip</key>
+				<integer>0</integer>
+				<key>TableLength</key>
+				<integer>0</integer>
+				<key>TableSignature</key>
+				<data>
+				U1NEVA==
 				</data>
 			</dict>
 		</array>
