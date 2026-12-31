@@ -13,3 +13,5 @@ python3 yamalar/applealc-ux333.py AppleALC.kext <hedef klasör>
 Betik, AppleALC 1.9.8 sürümünden `AppleALC-UX333.kext` üretir.
 
 **Sonuç:** Ses açılışta ve uykudan sonra çalışıyor.
+
+**Sonradan eklendi:** Bu düzeltme, Windows'tan yeniden başlatınca hoparlörün susmasını önlemiyordu. Onun nedeni ve çözümü [21. adımda](21-windows-sonrasi-ses.md).
