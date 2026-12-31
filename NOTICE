@@ -13,3 +13,5 @@ Bu lisansın dışında kalan dosyalar:
   (lisanslar/OpenCorePkg.txt).
 - acpi/SSDT-GPRW.dsl ve EFI/OC/ACPI/SSDT-GPRW.aml: RehabMan'in yönteminden ve
   Dortania'nın SSDT-GPRW yamasından uyarlandı, GPL 2.0 (lisanslar/GPL-2.0.txt).
+- EFI/OC/Kexts/ALC294JackFix.kext, Lilu'nun eklenti başlangıç kodunu (plugin_start.cpp)
+  içerir, BSD 3-Clause (lisanslar/Lilu.txt).

@@ -13,5 +13,6 @@ MSDM*
 EFI/OC/Kexts/*
 !EFI/OC/Kexts/UTBMap-UX333.kext
 !EFI/OC/Kexts/UVCProbeLengthFix.kext
+!EFI/OC/Kexts/ALC294JackFix.kext
 # Derleme ciktilari
 wifi-lqm/wifi-lqm

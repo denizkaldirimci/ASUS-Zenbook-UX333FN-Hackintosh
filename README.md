@@ -2,7 +2,7 @@
 
 ASUS ZenBook UX333FN için macOS Sonoma + Windows kurulumu. OpenCore ayarları, bu modele özel yamalar ve kurulumun her adımının açıklaması burada.
 
-*English: OpenCore setup for the ASUS ZenBook UX333FN (i7-8565U, UHD 620, MX150) running macOS Sonoma 14.8 alongside Windows. It contains model-specific ACPI patches, a USB port map, a camera fix, a speaker fix and an Apple push service fix for Intel Wi-Fi. Documentation is in Turkish; third-party drivers are linked, not included.*
+*English: OpenCore setup for the ASUS ZenBook UX333FN (i7-8565U, UHD 620, MX150) running macOS Sonoma 14.8 alongside Windows. It contains model-specific ACPI patches, a USB port map, a camera fix, speaker and headphone jack fixes, and an Apple push service fix for Intel Wi-Fi. Documentation is in Turkish; third-party drivers are linked, not included.*
 
 ![Açılış menüsünün önizlemesi](docs/img/menu.jpg)
 
@@ -27,7 +27,7 @@ ASUS ZenBook UX333FN için macOS Sonoma + Windows kurulumu. OpenCore ayarları, 
 |---|---|
 | UHD 620 hızlandırma (Metal 3, H.264/HEVC) | ✅ |
 | Uyku ve uyanma | ✅ |
-| Hoparlör, mikrofon | ✅ |
+| Hoparlör, mikrofon, kulaklık çıkışı | ✅ |
 | Wi-Fi, Bluetooth | ✅ |
 | Kamera | ✅ |
 | Touchpad, klavye, parlaklık ve klavye ışığı tuşları | ✅ |
@@ -37,7 +37,7 @@ ASUS ZenBook UX333FN için macOS Sonoma + Windows kurulumu. OpenCore ayarları, 
 | Windows ile çift açılış | ✅ |
 | Apple bildirim servisi bağlantısı | ✅ [`wifi-lqm`](wifi-lqm) ile |
 | iMessage, FaceTime | denenmedi |
-| Kulaklık, SD kart, USB-C hızlı hat, HDMI ses | denenmedi |
+| Kulaklık mikrofonu, SD kart, USB-C hızlı hat, HDMI ses | denenmedi |
 | NVIDIA MX150 | ❌ macOS desteklemiyor, pil için kapatılıyor |
 | AirDrop, Sidecar | ❌ Intel Wi-Fi sürücüsü desteklemiyor |
 | Gizli Wi-Fi ağları | ❌ Intel Wi-Fi sürücüsü desteklemiyor |
@@ -50,16 +50,17 @@ Boştaki pil tüketimi NVIDIA kartı kapatılınca 7,4 – 7,8 W'tan 4,2 W'a ind
 
 | # | Adım | # | Adım |
 |---|---|---|---|
-| 1 | [İlk açılış](docs/01-ilk-acilis.md) | 11 | [USB haritası](docs/11-usb-haritasi.md) |
-| 2 | [Tüm sürücüler](docs/02-tum-suruculer.md) | 12 | [Temizlik](docs/12-temizlik.md) |
-| 3 | [AirportItlwm](docs/03-airportitlwm.md) | 13 | [Açılış menüsü](docs/13-acilis-menusu.md) |
-| 4 | [Uyku](docs/04-uyku.md) | 14 | [Logo boyutu](docs/14-logo-boyutu.md) |
-| 5 | [Ses düzeni, Bluetooth](docs/05-ses-duzeni-bluetooth.md) | 15 | [RELEASE sürümü](docs/15-release.md) |
-| 6 | [Tuşlar, SIP](docs/06-tuslar.md) | 16 | [Wi-Fi kalitesi, bildirimler](docs/16-wifi-kalite.md) |
-| 7 | [Kamera](docs/07-kamera.md) | 17 | [HDMI: çıkış türü](docs/17-hdmi-cikis-turu.md) |
-| 8 | [NVIDIA: ölçüm ve deneme](docs/08-nvidia-deneme.md) | 18 | [HDMI: DDC hattı](docs/18-hdmi-ddc-hatti.md) |
-| 9 | [NVIDIA: kalıcı kapatma](docs/09-nvidia-kalici.md) | 19 | [Mac kimliği](docs/19-mac-kimligi.md) |
-| 10 | [Hoparlör](docs/10-hoparlor.md) | 20 | [İç diske taşıma](docs/20-ic-diske-tasima.md) |
+| 1 | [İlk açılış](docs/01-ilk-acilis.md) | 12 | [Temizlik](docs/12-temizlik.md) |
+| 2 | [Tüm sürücüler](docs/02-tum-suruculer.md) | 13 | [Açılış menüsü](docs/13-acilis-menusu.md) |
+| 3 | [AirportItlwm](docs/03-airportitlwm.md) | 14 | [Logo boyutu](docs/14-logo-boyutu.md) |
+| 4 | [Uyku](docs/04-uyku.md) | 15 | [RELEASE sürümü](docs/15-release.md) |
+| 5 | [Ses düzeni, Bluetooth](docs/05-ses-duzeni-bluetooth.md) | 16 | [Wi-Fi kalitesi, bildirimler](docs/16-wifi-kalite.md) |
+| 6 | [Tuşlar, SIP](docs/06-tuslar.md) | 17 | [HDMI: çıkış türü](docs/17-hdmi-cikis-turu.md) |
+| 7 | [Kamera](docs/07-kamera.md) | 18 | [HDMI: DDC hattı](docs/18-hdmi-ddc-hatti.md) |
+| 8 | [NVIDIA: ölçüm ve deneme](docs/08-nvidia-deneme.md) | 19 | [Mac kimliği](docs/19-mac-kimligi.md) |
+| 9 | [NVIDIA: kalıcı kapatma](docs/09-nvidia-kalici.md) | 20 | [İç diske taşıma](docs/20-ic-diske-tasima.md) |
+| 10 | [Hoparlör](docs/10-hoparlor.md) | 21 | [Windows'tan sonra ses](docs/21-windows-sonrasi-ses.md) |
+| 11 | [USB haritası](docs/11-usb-haritasi.md) | 22 | [Kulaklık çıkışı](docs/22-kulaklik.md) |
 
 `EFI/OC/config.plist` dosyasının geçmişi, her adımda hangi ayarın değiştiğini gösterir.
 
@@ -78,9 +79,9 @@ Bu depo tek başına çalışan bir EFI değildir. Başkalarının sürücüleri
 
 | Klasör | İçerik |
 |---|---|
-| `EFI/OC` | `config.plist`, bu modele özel ACPI yamaları, USB haritası ve kamera sürücüsü |
+| `EFI/OC` | `config.plist`, bu modele özel ACPI yamaları, USB haritası, kamera ve kulaklık sürücüleri |
 | `acpi` | ACPI yamalarının kaynakları |
-| `kext/UVCProbeLengthFix` | Kamera sürücüsünün kaynağı |
+| `kext` | Kamera (`UVCProbeLengthFix`) ve kulaklık (`ALC294JackFix`) sürücülerinin kaynağı |
 | `wifi-lqm` | Wi-Fi kalite yardımcısı |
 | `yamalar` | AppleALC ve OpenCanopy yamaları |
 | `tema` | Menü simgelerini çizen betik |
